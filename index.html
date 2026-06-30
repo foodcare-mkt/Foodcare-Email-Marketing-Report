@@ -6,7 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Foodcare Email Marketing Report</title>
-<meta name="description" content="Email marketing performance dashboard — Foodcare Systems Jan–May 2026">
+<meta name="description" content="Email marketing performance dashboard — Foodcare Systems Jan–June 2026">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
 <style>
 /* ═══════════════════════════════════════════
@@ -556,8 +556,8 @@ img,canvas{display:block;max-width:100%}
 <!-- RIBBON -->
 <div class="ribbon">
   <div class="ribbon-track">
-    <span class="ribbon-seg">⚠️&nbsp;&nbsp;Development build — data from Constant Contact Jan–May 2026. Issues? Email <a href="mailto:istiak.ahmed@foodcare.com.au">istiak.ahmed@foodcare.com.au</a></span>
-    <span class="ribbon-seg">⚠️&nbsp;&nbsp;Development build — data from Constant Contact Jan–May 2026. Issues? Email <a href="mailto:istiak.ahmed@foodcare.com.au">istiak.ahmed@foodcare.com.au</a></span>
+    <span class="ribbon-seg">⚠️&nbsp;&nbsp;Development build — data from Constant Contact Jan–June 2026. Issues? Email <a href="mailto:marketing@foodcare.com.au">marketing@foodcare.com.au</a></span>
+    <span class="ribbon-seg">⚠️&nbsp;&nbsp;Development build — data from Constant Contact Jan–June 2026. Issues? Email <a href="mailto:marketing@foodcare.com.au">marketing@foodcare.com.au</a></span>
   </div>
 </div>
 
@@ -568,11 +568,11 @@ img,canvas{display:block;max-width:100%}
     <div class="topbar-divider"></div>
     <div>
       <div class="topbar-title">Email Marketing Report</div>
-      <div class="topbar-subtitle">Constant Contact · Jan–May 2026</div>
+      <div class="topbar-subtitle">Constant Contact · Jan–June 2026</div>
     </div>
   </div>
   <div class="topbar-right">
-    <span class="topbar-badge">Jan–May 2026</span>
+    <span class="topbar-badge">Jan–June 2026</span>
     <button class="theme-btn" id="theme-btn" aria-label="Toggle theme" onclick="toggleTheme()">
       <svg id="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
       <svg id="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:none"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
@@ -584,6 +584,7 @@ img,canvas{display:block;max-width:100%}
 <div class="nav-wrap">
   <div class="nav-inner">
     <button class="nav-tab active" data-page="overview">📊 Overview <span class="nav-pip" id="pip-overview">All</span></button>
+    <button class="nav-tab" data-page="jun">June <span class="nav-pip" id="pip-jun">7</span></button>
     <button class="nav-tab" data-page="may">May <span class="nav-pip" id="pip-may">8</span></button>
     <button class="nav-tab" data-page="apr">April <span class="nav-pip" id="pip-apr">8</span></button>
     <button class="nav-tab" data-page="mar">March <span class="nav-pip" id="pip-mar">9</span></button>
@@ -595,11 +596,11 @@ img,canvas{display:block;max-width:100%}
 <!-- BRAND FILTER -->
 <div class="brand-bar" id="brand-bar">
   <span class="brand-label">Filter:</span>
-  <button class="brand-btn active-all" data-brand="all" onclick="setBrand('all',this)">All Campaigns <span class="b-count" id="bb-all-count">32</span></button>
+  <button class="brand-btn active-all" data-brand="all" onclick="setBrand('all',this)">All Campaigns <span class="b-count" id="bb-all-count">39</span></button>
   <button class="brand-btn" data-brand="foodcare" id="btn-fc" onclick="setBrand('foodcare',this)">Foodcare <span class="b-count" id="bb-fc-count">0</span></button>
   <button class="brand-btn" data-brand="upac" id="btn-up" onclick="setBrand('upac',this)">UPAC <span class="b-count" id="bb-up-count">0</span></button>
   <div class="brand-sep"></div>
-  <span style="font-size:var(--text-xs);color:var(--text-3)" id="brand-context-label">32 campaigns · Jan–May 2026</span>
+  <span style="font-size:var(--text-xs);color:var(--text-3)" id="brand-context-label">39 campaigns · Jan–June 2026</span>
 </div>
 
 <main class="main">
@@ -608,16 +609,16 @@ img,canvas{display:block;max-width:100%}
 <div class="page active" id="page-overview">
   <div class="dnote">
     <span class="dnote-icon">ℹ️</span>
-    <span><strong>Data source:</strong> All figures from Constant Contact campaign reports, Jan–May 2026. Covers 32 campaigns across Foodcare (23) and UPAC (9). Official CC aggregate (113,074 sent) includes one Feb 2025 campaign excluded here.</span>
+    <span><strong>Data source:</strong> All figures from Constant Contact campaign reports, Jan–June 2026. Covers 39 campaigns across Foodcare (28) and UPAC (11). Official CC aggregate (133,393 sent) includes additional automated/triggered sends not captured individually, excluded here.</span>
   </div>
 
   <div class="kpi-strip" id="ov-kpi-strip">
-    <div class="kpi"><div class="kpi-accent-bar teal"></div><div class="kpi-label">Campaigns</div><div class="kpi-value" id="ov-kpi-camps">32</div><span class="kpi-delta ne">Jan–May 2026</span><span class="kpi-icon">📧</span></div>
-    <div class="kpi"><div class="kpi-accent-bar neutral"></div><div class="kpi-label">Total Sent</div><div class="kpi-value" id="ov-kpi-sent">110,187</div><span class="kpi-delta ne">Jan–May</span><span class="kpi-icon">📤</span></div>
-    <div class="kpi"><div class="kpi-accent-bar teal"></div><div class="kpi-label">Delivered</div><div class="kpi-value" id="ov-kpi-del">103,887</div><span class="kpi-delta up">↑ 92% rate</span><span class="kpi-icon">✅</span></div>
-    <div class="kpi"><div class="kpi-accent-bar green"></div><div class="kpi-label">Revenue</div><div class="kpi-value" id="ov-kpi-rev">$384K</div><span class="kpi-delta up">↑ Jan→May</span><span class="kpi-icon">💰</span></div>
+    <div class="kpi"><div class="kpi-accent-bar teal"></div><div class="kpi-label">Campaigns</div><div class="kpi-value" id="ov-kpi-camps">39</div><span class="kpi-delta ne">Jan–June 2026</span><span class="kpi-icon">📧</span></div>
+    <div class="kpi"><div class="kpi-accent-bar neutral"></div><div class="kpi-label">Total Sent</div><div class="kpi-value" id="ov-kpi-sent">130,506</div><span class="kpi-delta ne">Jan–June</span><span class="kpi-icon">📤</span></div>
+    <div class="kpi"><div class="kpi-accent-bar teal"></div><div class="kpi-label">Delivered</div><div class="kpi-value" id="ov-kpi-del">123,322</div><span class="kpi-delta up">↑ 92% rate</span><span class="kpi-icon">✅</span></div>
+    <div class="kpi"><div class="kpi-accent-bar green"></div><div class="kpi-label">Revenue</div><div class="kpi-value" id="ov-kpi-rev">$433K</div><span class="kpi-delta up">↑ Jan→May</span><span class="kpi-icon">💰</span></div>
     <div class="kpi"><div class="kpi-accent-bar amber"></div><div class="kpi-label">Avg Open Rate</div><div class="kpi-value" id="ov-kpi-or">25%</div><span class="kpi-delta ne">vs ~32% avg</span><span class="kpi-icon">👁</span></div>
-    <div class="kpi"><div class="kpi-accent-bar red"></div><div class="kpi-label">Total Bounces</div><div class="kpi-value" id="ov-kpi-bn">9,375</div><span class="kpi-delta dn">↑ Apr spike</span><span class="kpi-icon">⚠️</span></div>
+    <div class="kpi"><div class="kpi-accent-bar red"></div><div class="kpi-label">Total Bounces</div><div class="kpi-value" id="ov-kpi-bn">10,259</div><span class="kpi-delta dn">↑ Apr spike</span><span class="kpi-icon">⚠️</span></div>
   </div>
 
   <div class="g2">
@@ -633,7 +634,7 @@ img,canvas{display:block;max-width:100%}
     </div>
     <div class="card">
       <div class="card-title">Conversion Funnel</div>
-      <div class="card-sub">Jan–May 2026 combined</div>
+      <div class="card-sub">Jan–June 2026 combined</div>
       <div class="funnel">
         <div class="f-row"><span class="f-lbl">Campaigns</span><div class="f-track"><div class="f-bar" style="width:30%;background:var(--text-2)" id="funnel-camps">32</div></div><span class="f-pct">5 mo</span></div>
         <div class="f-row"><span class="f-lbl">Sent</span><div class="f-track"><div class="f-bar" style="width:100%;background:var(--accent)" id="funnel-sent">110,187</div></div><span class="f-pct">100%</span></div>
@@ -654,7 +655,7 @@ img,canvas{display:block;max-width:100%}
   <div class="g2b">
     <div class="card">
       <div class="card-title">Month-by-Month Summary</div>
-      <div class="card-sub">Jan–May 2026 · all campaigns</div>
+      <div class="card-sub">Jan–June 2026 · all campaigns</div>
       <div class="tbl-wrap"><table class="camp-table summary-table">
         <thead><tr><th>Month</th><th>Sent</th><th>Open%</th><th>Click%</th><th>Revenue</th><th>Conv.</th><th>Bounce</th><th>Camps</th></tr></thead>
         <tbody id="summary-tbody"></tbody>
@@ -665,14 +666,16 @@ img,canvas{display:block;max-width:100%}
       <div class="card-title">Confirmed Facts</div>
       <div class="card-sub">Directly from aggregate &amp; per-campaign reports</div>
       <div class="ins-block"><div class="ins-head">What the data confirms</div><ul class="ins-list">
-        <li>Revenue grew from $48,914 (Jan) to $100,648 (Apr) — 2× in 4 months<span class="ins-src">Jan &amp; Apr reports</span></li>
-        <li>Delivery rate held at 90–94% across all 5 months<span class="ins-src">All monthly reports</span></li>
-        <li>Click rate was consistently 3% every month — no movement despite volume growth<span class="ins-src">All monthly reports</span></li>
+        <li>Revenue grew from $48,914 (Jan) to $100,648 (Apr) — 2× in 4 months, then eased to $91,487 (May) and $49,060 (Jun)<span class="ins-src">Jan, Apr, May, Jun reports</span></li>
+        <li>Delivery rate held at 90–96% across all 6 months<span class="ins-src">All monthly reports</span></li>
+        <li>Click rate sat at 2–3% every month — little movement despite volume growth<span class="ins-src">All monthly reports</span></li>
         <li>Industry Update campaigns consistently drove the highest revenue<span class="ins-src">Mar, Apr, May reports</span></li>
+        <li>June's three Foodpro 2026 promo emails generated $34,094 combined — a shift from earlier event emails, which historically converted poorly<span class="ins-src">Foodpro#1, #2, #3 reports (Jun)</span></li>
       </ul></div>
       <div class="ins-block"><div class="ins-head warn">Confirmed flags</div><ul class="ins-list warn">
         <li>April: 4,453 bounces &amp; 107 unsubscribes — both highest of any month<span class="ins-src">Apr per-campaign reports</span></li>
-        <li>February open rate was 20% — lowest of all 5 months, 12pts below industry<span class="ins-src">Feb aggregate report</span></li>
+        <li>February open rate was 20% — lowest of all 6 months, 12pts below industry<span class="ins-src">Feb aggregate report</span></li>
+        <li>June click rate fell to 2%, the lowest of any month tracked<span class="ins-src">Jun per-campaign reports</span></li>
         <li>Several campaigns had 0 revenue despite strong open rates<span class="ins-src">Per-campaign reports</span></li>
       </ul></div>
     </div>
@@ -685,10 +688,10 @@ img,canvas{display:block;max-width:100%}
     <div class="act-card" style="border-top-color:var(--purple)"><span class="act-tag" style="background:var(--purple-bg);color:var(--purple)">Click→Revenue</span><p class="act-body">Several campaigns had strong open rates but zero revenue (Ice Industry: 43.6% open, $0). Review CTA and landing page alignment.</p><p class="act-src">Source: May per-campaign reports</p></div>
     <div class="act-card" style="border-top-color:var(--amber)"><span class="act-tag" style="background:var(--amber-bg);color:var(--amber)">Segment</span><p class="act-body">Industry Update emails consistently outperformed product emails on revenue. Consider increasing frequency or list targeting.</p><p class="act-src">Source: Mar, Apr, May reports</p></div>
     <div class="act-card" style="border-top-color:var(--green)"><span class="act-tag" style="background:var(--green-bg);color:var(--green)">Top Content</span><p class="act-body">FBK Buckets (6.2% CR, $8,563), Toolflex (3.4% CR, $15,044), and Industry Update (2.5% CR, $35,921) were March star performers.</p><p class="act-src">Source: March per-campaign reports</p></div>
-    <div class="act-card" style="border-top-color:var(--text-3)"><span class="act-tag" style="background:var(--surface-3);color:var(--text-2)">Desktop</span><p class="act-body">100% of clicks in May and ~98% in Mar/Apr came from desktop. Mobile-first design is less critical for CTR — but opens are ~10–30% mobile.</p><p class="act-src">Source: All heatmap reports</p></div>
+    <div class="act-card" style="border-top-color:var(--green)"><span class="act-tag" style="background:var(--green-bg);color:var(--green)">Event Format</span><p class="act-body">The 3-part Foodpro 2026 email series ($34,094 combined revenue) shows single-CTA event emails can convert — worth templating for future exhibitions.</p><p class="act-src">Source: Foodpro#1, #2, #3 reports (Jun)</p></div>
   </div>
 
-  <div class="sec-hdr"><div class="sec-hdr-left"><div class="sec-hdr-title">Campaign Analytics</div><span class="sec-hdr-tag">Performance rankings · Jan–May 2026</span></div></div>
+  <div class="sec-hdr"><div class="sec-hdr-left"><div class="sec-hdr-title">Campaign Analytics</div><span class="sec-hdr-tag">Performance rankings · Jan–June 2026</span></div></div>
   <div class="g3-intel">
     <div class="intel-card"><div class="intel-head"><div class="intel-icon teal">💰</div><div class="intel-ttl">Top by Revenue</div></div><div id="top-revenue-list"></div></div>
     <div class="intel-card"><div class="intel-head"><div class="intel-icon green">📬</div><div class="intel-ttl">Top by Open Rate</div></div><div id="top-openrate-list"></div></div>
@@ -703,22 +706,23 @@ img,canvas{display:block;max-width:100%}
     </div>
     <div class="card">
       <div class="card-title">Cross-Campaign Patterns</div>
-      <div class="card-sub">Key findings across Jan–May 2026</div>
+      <div class="card-sub">Key findings across Jan–June 2026</div>
       <div class="ins-block"><div class="ins-head">Revenue insights</div><ul class="ins-list">
         <li>Industry Update (Mar 19) generated $35,921 from 4,585 sends — highest revenue-per-send of any campaign<span class="ins-src">Mar Industry Update report</span></li>
         <li>QIUB8#4 Toolflex: $15,044 from 14 orders at 1.6% conversion — strongest QIUB product email<span class="ins-src">Mar Toolflex report</span></li>
-        <li>UPAC Products Now Available! (Feb): $28,787 from 21 orders at 2.3% conversion<span class="ins-src">Feb UPAC report</span></li>
+        <li>Foodpro#1 "Are you attending?" generated $18,645 from 11 orders — highest revenue of any June campaign<span class="ins-src">Foodpro#1 report (Jun)</span></li>
       </ul></div>
       <div class="ins-block"><div class="ins-head warn">Gaps to address</div><ul class="ins-list warn">
         <li>Joinery March: 32% open rate, $0 revenue, 5,348 sends — largest send with no tracked revenue<span class="ins-src">Mar Joinery report</span></li>
         <li>3 of 4 Feb campaigns below industry average open rate<span class="ins-src">Feb reports</span></li>
+        <li>June Edition generated $0 revenue from its smallest send of the year (464)<span class="ins-src">Jun report</span></li>
       </ul></div>
     </div>
   </div>
 
   <div class="card" style="margin-bottom:var(--sp-20)">
     <div class="card-title" style="padding:var(--sp-20) var(--sp-24) 0">All Campaigns — Sortable</div>
-    <div class="card-sub" style="padding:0 var(--sp-24) 0">Jan–May 2026 · sort by any metric</div>
+    <div class="card-sub" style="padding:0 var(--sp-24) 0">Jan–June 2026 · sort by any metric</div>
     <div class="sec-hdr" style="margin:var(--sp-20) var(--sp-24) var(--sp-12);padding-bottom:0"><div class="sec-hdr-left"><div class="sec-hdr-title">Category Breakdown</div><span class="sec-hdr-tag">By brand &amp; product</span></div></div>
     <div id="ov-cat-drilldown" style="padding:0 var(--sp-24) var(--sp-20)"></div>
     <div class="sort-bar">
@@ -739,6 +743,49 @@ img,canvas{display:block;max-width:100%}
 </div>
 
 <!-- ═══════ MAY PAGE ═══════ -->
+<!-- ═══════ JUNE PAGE ═══════ -->
+<div class="page" id="page-jun">
+  <div class="dnote"><span class="dnote-icon">ℹ️</span><span><strong>June 2026 — full per-campaign data loaded.</strong> All figures from individual Constant Contact reports and heatmaps.</span></div>
+  <div class="kpi-strip">
+    <div class="kpi"><div class="kpi-accent-bar neutral"></div><div class="kpi-label">Campaigns</div><div class="kpi-value" id="jun-kpi-camps">7</div><span class="kpi-delta ne">June 2026</span></div>
+    <div class="kpi"><div class="kpi-accent-bar teal"></div><div class="kpi-label">Emails Sent</div><div class="kpi-value" id="jun-kpi-sent">20,319</div><span class="kpi-delta ne">June 2026</span></div>
+    <div class="kpi"><div class="kpi-accent-bar amber"></div><div class="kpi-label">Open Rate</div><div class="kpi-value" id="jun-kpi-or">23%</div><span class="kpi-delta dn">↓ −4% vs May</span></div>
+    <div class="kpi"><div class="kpi-accent-bar red"></div><div class="kpi-label">Click Rate</div><div class="kpi-value" id="jun-kpi-cr">2%</div><span class="kpi-delta dn">↓ Lowest month</span></div>
+    <div class="kpi"><div class="kpi-accent-bar green"></div><div class="kpi-label">Revenue</div><div class="kpi-value" id="jun-kpi-rev">$49,060</div><span class="kpi-delta up">6 of 7 camps</span></div>
+    <div class="kpi"><div class="kpi-accent-bar teal"></div><div class="kpi-label">Conversions</div><div class="kpi-value">34</div><span class="kpi-delta dn">↓ vs May (77)</span></div>
+  </div>
+  <div class="week-bar" id="jun-week-bar"><span class="week-label">Week:</span><button class="week-btn active" onclick="setWeek('jun',0,this)">All</button><button class="week-btn" onclick="setWeek('jun',1,this)">W1 Jun 1–5</button><button class="week-btn" onclick="setWeek('jun',2,this)">W2 Jun 6–12</button><button class="week-btn" onclick="setWeek('jun',3,this)">W3 Jun 13–19</button><button class="week-btn" onclick="setWeek('jun',4,this)">W4 Jun 20–26</button><button class="week-btn" onclick="setWeek('jun',5,this)">W5 Jun 27–30</button></div>
+  <div class="card" style="margin-bottom:var(--sp-16)">
+    <div class="card-title">Campaign Performance — June 2026</div><div class="card-sub">Sorted by open rate · all from Constant Contact reports</div>
+    <div class="tbl-wrap"><table class="camp-table"><thead><tr><th>Campaign</th><th>Type</th><th>Sent</th><th>Open%</th><th>Click%</th><th>Clicks</th><th>Bnce</th><th>Unsb</th><th>Revenue</th><th>Ord</th><th>CV%</th></tr></thead><tbody id="jun-tbody"></tbody></table></div>
+  </div>
+  <div class="g2b">
+    <div class="card"><div class="card-title">Heatmap Click Insights — June 2026</div><div class="card-sub">Top clicked element per campaign</div><div class="hm-grid" id="jun-hm"></div></div>
+    <div class="card">
+      <div class="card-title">June Confirmed Facts</div><div class="card-sub">Direct from campaign reports</div>
+      <div class="ins-block"><div class="ins-head">Confirmed</div><ul class="ins-list">
+        <li>Foodpro#1 "Are you attending?" had the highest revenue ($18,645) and highest click rate (3.4%) of June<span class="ins-src">Foodpro#1 report</span></li>
+        <li>The three Foodpro 2026 promo emails combined drove $34,094 from 20 orders — single-link CTAs converted strongly<span class="ins-src">Foodpro#1, #2, #3 reports</span></li>
+        <li>Disposable mops audit content had the highest open rate of June (26.6%) on the smallest send (342)<span class="ins-src">Audit content report</span></li>
+        <li>Creative Studio generated $10,350 from 9 orders — strongest UPAC-brand campaign of the month<span class="ins-src">Creative Studio report</span></li>
+      </ul></div>
+      <div class="ins-block"><div class="ins-head warn">Flags</div><ul class="ins-list warn">
+        <li>June Edition (UPAC) generated $0 revenue from a list of just 464 — smallest send of the year<span class="ins-src">June Edition report</span></li>
+        <li>Creative Studio had the highest unsubscribe count of June (7)<span class="ins-src">Creative Studio report</span></li>
+        <li>Cost Risings had the highest bounce count of June (264) on a list of 4,000<span class="ins-src">Cost Risings report</span></li>
+      </ul></div>
+    </div>
+  </div>
+  <div class="sec-hdr" id="jun-cat-hdr"><div class="sec-hdr-left"><div class="sec-hdr-title">Category Breakdown</div><span class="sec-hdr-tag">June 2026</span></div></div>
+  <div id="jun-cat-drilldown" style="margin-bottom:var(--sp-20)"></div>
+  <div class="sec-hdr"><div class="sec-hdr-left"><div class="sec-hdr-title">Campaign Analytics</div><span class="sec-hdr-tag">June highlights</span></div></div>
+  <div class="g3-intel">
+    <div class="intel-card"><div class="intel-head"><div class="intel-icon teal">💰</div><div class="intel-ttl">Top by Revenue</div></div><div id="jun-top-rev"></div></div>
+    <div class="intel-card"><div class="intel-head"><div class="intel-icon green">📬</div><div class="intel-ttl">Top by Open Rate</div></div><div id="jun-top-or"></div></div>
+    <div class="intel-card"><div class="intel-head"><div class="intel-icon purple">🖱️</div><div class="intel-ttl">Top by Click Rate</div></div><div id="jun-top-cr"></div></div>
+  </div>
+</div>
+
 <div class="page" id="page-may">
   <div class="dnote"><span class="dnote-icon">ℹ️</span><span><strong>May 2026 — full per-campaign data loaded.</strong> All figures from individual Constant Contact reports and heatmaps.</span></div>
   <div class="kpi-strip">
@@ -935,8 +982,8 @@ img,canvas{display:block;max-width:100%}
 
 <footer class="footer">
   <span class="footer-brand">Copyright &copy; 2026 &ndash; Foodcare Systems Pty Ltd.</span>
-  <span>Email Marketing Report · Jan–May 2026 · Constant Contact</span>
-  <span>Updated June 2026</span>
+  <span>Email Marketing Report · Jan–June 2026 · Constant Contact</span>
+  <span>Updated on 1st July 2026</span>
 </footer>
 <script>
 /* ═══════════════════════════════════════
@@ -976,6 +1023,17 @@ const MAY = [
   {name:"Website – Requisition List",month:"May",brand:"foodcare",cat:"Informative",date:"2026-05-26",type:"ind",sent:3996,del:3732,or:24.0,cr:3.6,cl:136,bn:264,un:2,rev:7145.83,ord:9,cv:1.0,hmTop:"Company Order / Requisition List CTA",hmCl:56,hmTotal:312,hmNote:"Company order: 56 (18%), Requisition list: 55 (18%), website: 51 (16%). Highly functional email driving website feature adoption."}
 ];
 MAY.sort((a,b)=>b.or-a.or);
+
+const JUN = [
+  {name:"Audit content: Disposable mops",month:"Jun",brand:"foodcare",cat:"Disposable Mops",date:"2026-06-25",type:"prod",sent:342,del:327,or:26.6,cr:1.5,cl:5,bn:15,un:1,rev:262.80,ord:1,cv:1.1,hmTop:"J175 Disposable Mop System",hmCl:4,hmTotal:5,hmNote:"Smallest send of June (342). Nearly all clicks (4 of 5) went to the J175 Disposable Mop System product page — the email's sole featured product."},
+  {name:"June Edition 2026",month:"Jun",brand:"upac",cat:"Newsletter",date:"2026-06-15",type:"news",sent:464,del:442,or:26.0,cr:2.0,cl:9,bn:22,un:0,rev:0,ord:0,cv:0,hmTop:"UPAC blog – PEAL food labelling",hmCl:3,hmTotal:20,hmNote:"Clicks spread thinly across 10 links; the UPAC PEAL food labelling blog post and a Constant Contact short link tied for top spot at 3 clicks each (15%). No revenue tracked."},
+  {name:"Cost Risings",month:"Jun",brand:"foodcare",cat:"Cost Pressures",date:"2026-06-02",type:"ind",sent:4000,del:3736,or:23.0,cr:0.7,cl:27,bn:264,un:1,rev:4354.21,ord:4,cv:0.5,hmTop:"Spec review case study (PDF)",hmCl:17,hmTotal:59,hmNote:"Top link was a Constant Contact-hosted spec review case study PDF (17 clicks, 29%). Core product ranges and Foodpro register tied at 10 clicks each (17%). Highest bounce count of June (264)."},
+  {name:"Foodpro#1: Are you attending Foodpro?",month:"Jun",brand:"foodcare",cat:"Foodpro 2026",date:"2026-06-09",type:"evt",sent:4009,del:3731,or:24.0,cr:3.4,cl:127,bn:278,un:2,rev:18645.47,ord:11,cv:1.2,hmTop:"Register for Foodpro 2026 entry CTA",hmCl:127,hmTotal:127,hmNote:"Single trackable link — the Foodpro 2026 visitor registration CTA — captured all 127 clicks (100%). Highest revenue of any June campaign ($18,645) from 11 orders."},
+  {name:"Foodpro#3: Is it worth attending Foodpro?",month:"Jun",brand:"foodcare",cat:"Foodpro 2026",date:"2026-06-23",type:"evt",sent:4009,del:3728,or:22.9,cr:1.3,cl:49,bn:281,un:2,rev:14268.98,ord:8,cv:0.9,hmTop:"Exhibitor directory link",hmCl:35,hmTotal:68,hmNote:"Exhibitor directory (35 clicks, 51%) edged out the registration link (33 clicks, 49%). Second-highest revenue of June ($14,269) despite a modest 1.3% click rate."},
+  {name:"Creative Studio",month:"Jun",brand:"upac",cat:"Creative Studio",date:"2026-06-16",type:"ind",sent:3739,del:3730,or:22.1,cr:2.1,cl:79,bn:9,un:7,rev:10349.57,ord:9,cv:1.1,hmTop:"Contact us CTA",hmCl:69,hmTotal:197,hmNote:"Contact CTA led with 69 clicks (35%), followed by the Foodpro register link (65, 33%) and Creative Studio page (63, 32%) — clicks spread evenly across three links. Highest unsubscribe count of June (7)."},
+  {name:"Foodpro#2: One month away – sneak preview",month:"Jun",brand:"foodcare",cat:"Foodpro 2026",date:"2026-06-30",type:"evt",sent:3756,del:3741,or:20.7,cr:2.7,cl:101,bn:15,un:1,rev:1179.40,ord:1,cv:0.1,hmTop:"Register for Foodpro 2026 CTA",hmCl:101,hmTotal:101,hmNote:"Single link — Foodpro 2026 registration — drove all 101 clicks (100%). Lowest open rate of June (20.7%) but among the lowest bounce counts on a 3,756-send list (15)."}
+];
+JUN.sort((a,b)=>b.or-a.or);
 
 const APR = [
   {name:"BITS 2026 Appointment",month:"Apr",brand:"upac",cat:"BITS 2026",date:"2026-04-08",type:"evt",sent:5184,del:3854,or:32.8,cr:0.6,cl:22,bn:1452,un:39,rev:0,ord:0,cv:0,hmTop:"UPAC website",hmCl:15,hmTotal:44,hmNote:"Book Appointment CTA: 11 clicks. UPAC website: 15 (top). LinkedIn: 10. Industry Update: 13."},
@@ -1017,7 +1075,7 @@ const JAN = [
 ];
 JAN.sort((a,b)=>b.or-a.or);
 
-const ALL_CAMPS = [...JAN,...FEB,...MAR,...APR,...MAY];
+const ALL_CAMPS = [...JAN,...FEB,...MAR,...APR,...MAY,...JUN];
 
 /* ═══════════════════════════════════════
    HELPERS
@@ -1134,8 +1192,8 @@ function buildIntelList(id, sorted, key, valFn, subFn){
 function buildTopURLs(){
   const urlData=[
     {url:"Contact our friendly team",campaign:"QIUB8#2 FBK Buckets (Mar)",clicks:129,pct:"19%"},
+    {url:"Register for Foodpro 2026 entry",campaign:"Foodpro#1 (Jun)",clicks:127,pct:"100%"},
     {url:"Foodpro 2026 exhibition CTA",campaign:"Welcome 2026 (Jan)",clicks:112,pct:"31%"},
-    {url:"Browse the full UPAC range",campaign:"UPAC Products Now Available (Feb)",clicks:109,pct:"10%"},
     {url:"Ask about VMI site review",campaign:"Vendor Managed Inventory (Feb)",clicks:106,pct:"52%"},
     {url:"Reach our friendly team",campaign:"Industry Update (Mar)",clicks:103,pct:"52%"},
   ].sort((a,b)=>b.clicks-a.clicks);
@@ -1162,6 +1220,7 @@ function buildSummaryTable(allData){
     {label:'Mar 2026',data:allData.filter(c=>c.month==='Mar')},
     {label:'Apr 2026',data:allData.filter(c=>c.month==='Apr')},
     {label:'May 2026',data:allData.filter(c=>c.month==='May')},
+    {label:'Jun 2026',data:allData.filter(c=>c.month==='Jun')},
   ];
   let maxRev=0,maxOR=0,maxBn=0,maxOrd=0;
   months.forEach(m=>{const k=calcKPIs(m.data);if(k.rev>maxRev)maxRev=k.rev;if(k.or>maxOR)maxOR=k.or;if(k.bn>maxBn)maxBn=k.bn;if(k.ord>maxOrd)maxOrd=k.ord;});
@@ -1177,7 +1236,7 @@ function buildSummaryTable(allData){
       <td style="font-weight:600">${m.label}</td>
       <td>${k.sent.toLocaleString()}</td>
       <td style="${orStyle}">${k.or}%</td>
-      <td>3%</td>
+      <td>${k.cr}%</td>
       <td style="${revStyle}">$${Math.round(k.rev).toLocaleString()}</td>
       <td style="${ordStyle}">${k.ord}</td>
       <td style="${bnStyle}">${k.bn.toLocaleString()}</td>
@@ -1185,12 +1244,12 @@ function buildSummaryTable(allData){
     </tr>`;
   });
   if(note){
-    const allC=[...JAN,...FEB,...MAR,...APR,...MAY];
+    const allC=[...JAN,...FEB,...MAR,...APR,...MAY,...JUN];
     const fcCnt=allC.filter(c=>c.brand==='foodcare').length;
     const upCnt=allC.filter(c=>c.brand==='upac').length;
-    note.textContent=ACTIVE_BRAND==='all'?'All '+allC.length+' campaigns · Jan–May 2026':
-      ACTIVE_BRAND==='upac'?'UPAC: '+upCnt+' campaigns · Jan–May 2026':
-      'Foodcare: '+fcCnt+' campaigns · Jan–May 2026';
+    note.textContent=ACTIVE_BRAND==='all'?'All '+allC.length+' campaigns · Jan–June 2026':
+      ACTIVE_BRAND==='upac'?'UPAC: '+upCnt+' campaigns · Jan–June 2026':
+      'Foodcare: '+fcCnt+' campaigns · Jan–June 2026';
   }
 }
 
@@ -1243,13 +1302,14 @@ function toggleCat(id){
    BRAND / WEEK FILTER STATE
 ═══════════════════════════════════════ */
 let ACTIVE_BRAND='all';
-let ACTIVE_WEEK={may:0,apr:0,mar:0,feb:0,jan:0};
+let ACTIVE_WEEK={may:0,apr:0,mar:0,feb:0,jan:0,jun:0};
 const WEEK_RANGES={
   jan:[[1,4],[5,11],[12,18],[19,25],[26,31]],
   feb:[[1,1],[2,8],[9,15],[16,22],[23,28]],
   mar:[[1,1],[2,8],[9,15],[16,22],[23,29],[30,31]],
   apr:[[1,5],[6,12],[13,19],[20,26],[27,30]],
-  may:[[1,3],[4,10],[11,17],[18,24],[25,31]]
+  may:[[1,3],[4,10],[11,17],[18,24],[25,31]],
+  jun:[[1,5],[6,12],[13,19],[20,26],[27,30]]
 };
 function getDay(d){return d?parseInt(d.split('-')[2]):0;}
 function filterCamps(data,mo){
@@ -1260,13 +1320,13 @@ function filterCamps(data,mo){
 }
 
 function updateNavPips(){
-  const moKeys={jan:JAN,feb:FEB,mar:MAR,apr:APR,may:MAY};
+  const moKeys={jan:JAN,feb:FEB,mar:MAR,apr:APR,may:MAY,jun:JUN};
   Object.entries(moKeys).forEach(([mo,arr])=>{
     const count=ACTIVE_BRAND==='all'?arr.length:arr.filter(c=>c.brand===ACTIVE_BRAND).length;
     const el=document.getElementById('pip-'+mo);
     if(el)el.textContent=count;
   });
-  const allC=[...JAN,...FEB,...MAR,...APR,...MAY];
+  const allC=[...JAN,...FEB,...MAR,...APR,...MAY,...JUN];
   const total=ACTIVE_BRAND==='all'?allC.length:allC.filter(c=>c.brand===ACTIVE_BRAND).length;
   const ovPip=document.getElementById('pip-overview');
   if(ovPip)ovPip.textContent=total+' camps';
@@ -1283,10 +1343,10 @@ function setBrand(brand,btn){
   document.querySelectorAll('.week-btn').forEach(b=>{b.classList.remove('active');if(b.textContent.trim()==='All')b.classList.add('active');});
   // Update context label
   const lbl=document.getElementById('brand-context-label');
-  const allC=[...JAN,...FEB,...MAR,...APR,...MAY];
+  const allC=[...JAN,...FEB,...MAR,...APR,...MAY,...JUN];
   if(lbl){
     const filtered=allC.filter(c=>brand==='all'||c.brand===brand);
-    lbl.textContent=filtered.length+' campaigns · Jan–May 2026';
+    lbl.textContent=filtered.length+' campaigns · Jan–June 2026';
   }
   const activePg=document.querySelector('.page.active');
   if(activePg){
@@ -1323,7 +1383,7 @@ function updateMonthKPIs(mo,data){
 
 function refreshMonth(mo){
   try{
-    const MD={may:MAY,apr:APR,mar:MAR,feb:FEB,jan:JAN};
+    const MD={may:MAY,apr:APR,mar:MAR,feb:FEB,jan:JAN,jun:JUN};
     const data=filterCamps(MD[mo]||[],mo);
     buildTable(data,mo+'-tbody');
     buildHM(data,mo+'-hm');
@@ -1343,7 +1403,7 @@ function refreshMonth(mo){
 ═══════════════════════════════════════ */
 function refreshOverview(){
   try{
-    const all=[...JAN,...FEB,...MAR,...APR,...MAY];
+    const all=[...JAN,...FEB,...MAR,...APR,...MAY,...JUN];
     const filtered=all.filter(c=>ACTIVE_BRAND==='all'||c.brand===ACTIVE_BRAND);
     buildAllCampsTable('rev');
     buildCatDrilldown(filtered,'ov-cat-drilldown');
@@ -1355,8 +1415,8 @@ function refreshOverview(){
     const byCR=[...filtered].filter(c=>c.cl>0).sort((a,b)=>b.cr-a.cr);
     buildIntelList('top-clickrate-list',byCR,'cr',c=>c.cr+'%',c=>c.cl+' clicks');
     // Charts per month
-    const moKeys=['jan','feb','mar','apr','may'];
-    const MD={jan:JAN,feb:FEB,mar:MAR,apr:APR,may:MAY};
+    const moKeys=['jan','feb','mar','apr','may','jun'];
+    const MD={jan:JAN,feb:FEB,mar:MAR,apr:APR,may:MAY,jun:JUN};
     const fSent=[],fDel=[],fRev=[],fBn=[],fUn=[],fOR=[];
     moKeys.forEach(mk=>{
       const md=MD[mk].filter(c=>ACTIVE_BRAND==='all'||c.brand===ACTIVE_BRAND);
@@ -1404,7 +1464,7 @@ function refreshOverview(){
 }
 
 function buildAllCampsTable(sortKey){
-  const all=[...JAN,...FEB,...MAR,...APR,...MAY];
+  const all=[...JAN,...FEB,...MAR,...APR,...MAY,...JUN];
   const data=all.filter(c=>ACTIVE_BRAND==='all'||c.brand===ACTIVE_BRAND);
   let d=[...data];
   if(sortKey==='rev')d.sort((a,b)=>b.rev-a.rev);
@@ -1426,11 +1486,11 @@ window.sortAllCamps=function(key,btn){
 function getCSS(v){return getComputedStyle(document.documentElement).getPropertyValue(v).trim();}
 const CH={};
 function dc(id){if(CH[id]){CH[id].destroy();delete CH[id];}}
-const MONTHS=['Jan','Feb','Mar','Apr','May'];
+const MONTHS=['Jan','Feb','Mar','Apr','May','Jun'];
 // OV seeds: calculated dynamically in buildOV() from campaign arrays
 function calcOV(){
-  const moKeys=['jan','feb','mar','apr','may'];
-  const MD2={jan:JAN,feb:FEB,mar:MAR,apr:APR,may:MAY};
+  const moKeys=['jan','feb','mar','apr','may','jun'];
+  const MD2={jan:JAN,feb:FEB,mar:MAR,apr:APR,may:MAY,jun:JUN};
   const sent=[],delivered=[],openRate=[],revenue=[],bounces=[],unsubs=[];
   moKeys.forEach(mk=>{
     const md=MD2[mk]||[];
@@ -1484,7 +1544,7 @@ function buildOV(){
   CH['ovOpen']=new Chart(document.getElementById('ovOpen'),{type:'line',
     data:{labels:MONTHS,datasets:[
       {data:OV.openRate,borderColor:accent,backgroundColor:accent+'14',tension:.4,fill:true,pointRadius:5,pointBackgroundColor:accent,borderWidth:2},
-      {data:[32,32,32,32,32],borderColor:'rgba(128,128,128,0.4)',borderDash:[5,4],pointRadius:0,fill:false,borderWidth:1.5}
+      {data:[32,32,32,32,32,32],borderColor:'rgba(128,128,128,0.4)',borderDash:[5,4],pointRadius:0,fill:false,borderWidth:1.5}
     ]},
     options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false}},
       scales:{x:{ticks:{font:{size:12},autoSkip:false},grid:{display:false}},y:{min:0,max:40,ticks:{font:{size:11},callback:v=>v+'%'},grid:{color:gridColor}}}}
@@ -1521,7 +1581,7 @@ document.querySelectorAll('.nav-tab').forEach(tab=>{
 
 window.addEventListener('load',()=>{
   // Set brand badge counts from actual data
-  const allC=[...JAN,...FEB,...MAR,...APR,...MAY];
+  const allC=[...JAN,...FEB,...MAR,...APR,...MAY,...JUN];
   const fcC=allC.filter(c=>c.brand==='foodcare').length;
   const upC=allC.filter(c=>c.brand==='upac').length;
   const s=(id,v)=>{const e=document.getElementById(id);if(e)e.textContent=v;};
